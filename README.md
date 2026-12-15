@@ -16,7 +16,7 @@ A story can look complete in a backlog while important assumptions remain unreso
 - Dependencies and delivery risks
 - Questions for the Product Owner, developers, and testers
 
-The principle: **Use AI to challenge the story, not simply rewrite it.** The team remains responsible for validating suggestions and deciding readiness.
+The principle: **Use AI to challenge the story, not simply rewrite it.** The team remains responsible for validating suggestions and deciding readiness..
 
 ## Try the browser demo
 
